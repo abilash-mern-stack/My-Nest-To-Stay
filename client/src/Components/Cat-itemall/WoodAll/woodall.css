@@ -1,0 +1,235 @@
+.woodall-category-container {
+    padding: 20px;
+    margin-bottom: 40px;
+    margin-top: 70px;
+}
+
+.woodall-header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.woodall-header-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-right: 10px;
+}
+
+.woodall-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start; 
+    position: relative;
+}
+
+.woodall-card {
+    width: 300px;
+    height: 570px; 
+    background: #f8f9fa; 
+    border: 1px solid #dee2e6; 
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.woodall-card:hover {
+    transform: translateY(-8px); 
+}
+
+.woodall-carousel {
+    margin-bottom: 15px;
+}
+
+.woodall-card-content {
+    padding: 20px; 
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    overflow: hidden;
+}
+
+.woodall-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.woodall-header h3 {
+    font-size: 20px; 
+    color: #190ede; 
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.woodall-card-content p {
+    margin: 5px 0;
+    color: #495057; 
+    word-wrap: break-word;
+}
+
+.woodall-card-content p strong {
+    color: #000;
+}
+
+.woodall-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.woodall-view-details-button,
+.woodall-favourite-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.woodall-like-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+}
+
+.woodall-favourite-button {
+    font-size: 20px;
+    cursor: pointer;
+    width: auto; 
+    background: transparent; 
+    border: none; 
+    margin: 0 0 5px 0; 
+}
+
+.woodall-like-count {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.woodall-view-details-button:hover,
+.woodall-favourite-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+}
+
+.woodall-favourite-icon {
+    font-size: 24px;
+}
+
+.woodall-favourite-icon.filled {
+    color: red;
+}
+
+.woodall-carousel img {
+    height: 200px; 
+    width: 100%; 
+    object-fit: cover; 
+}
+.woodall-search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto; 
+    margin-top: -40px;
+}
+
+.woodall-search-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px; 
+    font-size: 16px;
+    width: 100%; 
+    max-width: 500px;
+    transition: border-color 0.3s;
+}
+
+.woodall-search-container button {
+    padding: 12px 15px; 
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.woodall-search-container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.woodall-search-container button:active {
+    transform: translateY(0); 
+}
+
+/* Media Queries */
+@media screen and (max-width: 600px) {
+    .woodall-card {
+        width: 80%;
+        height: auto;
+    }
+
+    .woodall-header-container h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 900px) and (min-width: 600px) {
+    .woodall-card {
+        width: 40%;
+        height: auto; 
+    }
+    .woodall-card-content p {
+        font-size: 13px;
+    }
+    .woodall-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 900px) {
+    .woodall-card {
+        width: 23%;
+        height: auto; 
+    }
+    .woodall-card-content p {
+        font-size: 11px;
+    }
+    .woodall-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+    .woodall-card {
+        width: 23%;
+        height: auto; 
+    }
+    .woodall-card-content p {
+        font-size: 13px;
+    }
+    .woodall-header-container h2 {
+        font-size: 25px;
+    }
+}

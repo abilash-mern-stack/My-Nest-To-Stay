@@ -1,0 +1,291 @@
+.cateringall-main-container {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .cateringall-filter {
+    flex: 0 0 250px; 
+    position: sticky; 
+    top: 0;
+  }
+  
+  .cateringall-content {
+    flex-grow: 1;
+    margin-top: 90px;
+  }
+  
+  /* Header Section */
+  .cateringall-header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+    position: relative;
+  }
+  
+  .cateringall-header-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-right: 10px;
+  }
+  
+  /* Carousel Images */
+  .cateringall-carousel img {
+    height: 150px;
+    width: 100%;
+    object-fit: cover;
+  }
+  
+  /* Search Container */
+  .cateringall-search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    margin-top: -40px;
+  }
+  
+  .cateringall-search-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px;
+    font-size: 16px;
+    width: 100%;
+    max-width: 500px;
+    transition: border-color 0.3s;
+  }
+  
+  .cateringall-search-container button {
+    padding: 12px 15px;
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+  }
+  
+  .cateringall-search-container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+  }
+  
+  .cateringall-search-container button:active {
+    transform: translateY(0);
+  }
+  
+  /* Card Container */
+  .cateringall-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: flex-start; 
+  }
+  
+  /* Individual Card */
+  .cateringall-card {
+    width: 280px;
+    height: 500px;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .cateringall-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  /* Card Content */
+  .cateringall-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+  }
+  
+  .cateringall-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .cateringall-header h3 {
+    font-size: 20px;
+    color: #190ede;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+  .cateringall-header p {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .cateringall-card-content p {
+    margin: 5px 0;
+    color: #495057;
+    word-wrap: break-word;
+  }
+  
+  .cateringall-card-content p strong {
+    color: #000;
+  }
+  
+  /* Card Buttons */
+  .cateringall-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .cateringall-view-details-button,
+  .cateringall-favourite-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+  }
+  
+  /* Like Container */
+  .cateringall-like-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  
+  .cateringall-favourite-button {
+    font-size: 20px;
+    cursor: pointer;
+    width: auto;
+    background: transparent;
+    border: none;
+    margin: 0 0 5px 0;
+  }
+  
+  .cateringall-like-count {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  /* Hover Effects */
+  .cateringall-view-details-button:hover,
+  .cateringall-favourite-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+  }
+  
+  /* Favourite Icon */
+  .cateringall-favourite-icon {
+    font-size: 24px;
+  }
+  
+  .cateringall-favourite-icon.filled {
+    color: red;
+  }
+  
+  /* Mobile Breakpoints */
+  @media screen and (max-width: 600px) {
+    .cateringall-card-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      width: 100%;
+      height: 100%;
+    }
+  
+    .cateringall-card {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 10px;
+    }
+  
+    .cateringall-search-container {
+      flex-direction: row;
+    }
+  }
+  
+  @media (max-width: 750px) and (min-width: 600px) {
+    .cateringall-card {
+      width: 80%;
+      height: auto;
+      margin-left: 34px;
+    }
+  
+    .cateringall-header-container h2 {
+      font-size: 18px;
+    }
+  }
+  
+  @media (max-width: 950px) and (min-width: 750px) {
+    .cateringall-card {
+      width: 46%;
+      height: auto;
+    }
+  
+    .cateringall-header-container h2 {
+      font-size: 25px;
+    }
+  }
+  
+  @media (max-width: 1100px) and (min-width: 950px) {
+    .cateringall-card {
+      width: 30%;
+      height: auto;
+      margin-left: 7px;
+    }
+  
+    .cateringall-header-container h2 {
+      font-size: 25px;
+    }
+  
+    .cateringall-filter {
+      max-width: 20%;
+    }
+  }
+  
+  @media (max-width: 1200px) and (min-width: 1100px) {
+    .cateringall-card {
+      width: 29%;
+      height: auto;
+      margin-left: 6px;
+    }
+  
+    .cateringall-header-container h2 {
+      font-size: 25px;
+    }
+  }
+  
+  @media (max-width: 1300px) and (min-width: 1200px) {
+    .cateringall-card {
+      width: 22%;
+      height: auto;
+      margin-left: 7px;
+    }
+  
+    .cateringall-header-container h2 {
+      font-size: 25px;
+    }
+  }
+  

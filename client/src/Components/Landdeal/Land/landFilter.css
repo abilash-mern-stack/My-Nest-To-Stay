@@ -1,0 +1,116 @@
+/* Reuse the exact same CSS as houseFilter.css */
+.house-filter-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .house-filter-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end;
+  }
+  
+  .house-filter-column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .house-filter-column label {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+  }
+  
+  .house-filter-select,
+  .house-filter-input {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+    font-size: 14px;
+    transition: border 0.3s ease;
+    width: 100%;
+  }
+  
+  .house-filter-budget {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .house-filter-input {
+    min-width: 0;
+  }
+  
+  .house-filter-select:focus,
+  .house-filter-input:focus {
+    border-color: #007bff;
+    outline: none;
+    background-color: #fff;
+  }
+  
+  .house-filter-action {
+    display: flex;
+    align-items: flex-end;
+  }
+  
+  .house-filter-apply-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    font-weight: 500;
+    height: 40px;
+    white-space: nowrap;
+  }
+  
+  .house-filter-apply-button:hover {
+    background-color: #0069d9;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .house-filter-column {
+      min-width: 150px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .house-filter-navbar {
+      padding: 12px 15px;
+    }
+    
+    .house-filter-grid {
+      gap: 12px;
+    }
+    
+    .house-filter-column {
+      min-width: 120px;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .house-filter-column {
+      min-width: calc(50% - 10px);
+    }
+    
+    .house-filter-action {
+      min-width: 100%;
+    }
+    
+    .house-filter-apply-button {
+      width: 100%;
+    }
+  }

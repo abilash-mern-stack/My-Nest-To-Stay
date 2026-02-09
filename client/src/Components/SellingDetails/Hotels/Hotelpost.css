@@ -1,0 +1,128 @@
+.hotel-post-container {
+  padding: 40px;
+  max-width: 900px;
+  margin: 30px auto;
+  background: linear-gradient(to bottom right, #ffffff, #f9f9f9);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  margin-top: 80px;
+  margin-bottom: 50px;
+}
+
+.hotel-title {
+  text-align: center;
+  color: #ed155d;
+  font-family: 'Roboto', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hotel-description {
+  margin-bottom: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555555;
+}
+
+.image-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.image-gallery img {
+  max-width: 200px;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.features-list {
+  margin: 20px 0;
+  padding-left: 20px;
+  font-size: 16px;
+  color: #333333;
+}
+
+.features-list li {
+  margin-bottom: 10px;
+  list-style-type: disc;
+}
+
+.pricing {
+  font-size: 20px;
+  font-weight: 600;
+  color: #28a745;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.book-now-button {
+  background-color: #0056b3;
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.book-now-button:hover {
+  background-color: #004494;
+  transform: scale(1.05);
+}
+
+.book-now-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.snackbar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 300px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  text-align: center;
+  font-size: 16px;
+  animation: fadeIn 0.5s ease, fadeOut 0.5s ease 5.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,233 @@
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+.ad-form-container {
+  width: 100%;
+  max-width: 1100px;
+  padding: 3rem 3rem;
+  margin: 3rem auto;
+  background: linear-gradient(135deg, #ffffff 0%, #f3f4f7 100%);
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.08),
+    0 6px 20px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  margin-top: 100px;
+  margin-bottom: 50px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ad-form-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #251A64, #3c2a9f, #251A64);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ===========================
+   HEADINGS
+=========================== */
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 3rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #251A64, #3c2a9f);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h3 {
+  text-align: center;
+  color: #34495e;
+  margin-bottom: 2.5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, #251A64, #3c2a9f);
+  border-radius: 2px;
+}
+
+/* ===========================
+   FORM GROUP
+=========================== */
+.form-group {
+  margin-bottom: 2.2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 1rem;
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+textarea,
+select {
+  width: 100%;
+  padding: 1.1rem 1.3rem;
+  border: 2px solid #e9ecef;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  background: #ffffff;
+  transition: all 0.3s;
+  box-shadow: 
+    0 2px 8px rgba(0, 0, 0, 0.05),
+    inset 0 1px 2px rgba(255, 255, 255, 0.8);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #251A64;
+  outline: none;
+  background: #fff;
+  box-shadow: 
+    0 4px 20px rgba(37, 26, 100, 0.15),
+    0 0 0 4px rgba(37, 26, 100, 0.15);
+}
+
+/* ===========================
+   OPTION BUTTON GRID
+=========================== */
+.options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.option {
+  padding: 1rem 1.5rem;
+  border: 2px solid #e9ecef;
+  cursor: pointer;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+  transition: 0.3s;
+  font-weight: 500;
+  color: #495057;
+}
+
+.option:hover {
+  background: linear-gradient(135deg, #251A64, #3c2a9f);
+  color: white;
+  border-color: #251A64;
+  transform: translateY(-2px);
+}
+
+.option.selected {
+  background: linear-gradient(135deg, #251A64, #3c2a9f);
+  color: white;
+  border-color: #251A64;
+}
+
+/* ===========================
+   PHOTO GRID
+=========================== */
+.photo-previews {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+}
+
+.photo-preview {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 
+    0 6px 20px rgba(0, 0, 0, 0.1),
+    0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.photo-preview button {
+  background: linear-gradient(135deg, #d9534f, #c9302c);
+}
+
+/* ===========================
+   SUBMIT BUTTON
+=========================== */
+.submit-button-container {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.submit-button {
+  background: linear-gradient(135deg, #251A64, #3c2a9f);
+  color: white;
+  padding: 1.25rem 3rem;
+  border: none;
+  border-radius: 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  width: 40%;
+  max-width: 350px;
+  transition: 0.3s;
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #1c1453, #34208b);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 1024px) {
+  .options { grid-template-columns: repeat(3, 1fr); }
+  .photo-previews { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  h2 { font-size: 2.4rem; }
+  .ad-form-container { padding: 2rem; }
+
+  .options { grid-template-columns: repeat(2, 1fr); }
+  .photo-previews { grid-template-columns: repeat(2, 1fr); }
+
+  .submit-button { width: 70%; }
+}
+
+@media (max-width: 480px) {
+  .ad-form-container {
+    padding: 1.2rem;
+    margin: 1rem;
+  }
+
+  .options { grid-template-columns: 1fr; }
+  .photo-previews { grid-template-columns: repeat(2, 1fr); }
+
+  .submit-button { width: 90%; }
+}

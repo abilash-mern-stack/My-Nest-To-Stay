@@ -1,0 +1,236 @@
+.pipewireall-category-container {
+    padding: 20px;
+    margin-bottom: 40px;
+    margin-top: 70px;
+}
+
+.pipewireall-header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.pipewireall-header-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-right: 10px;
+}
+
+.pipewireall-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start; 
+    position: relative;
+}
+
+.pipewireall-card {
+    width: 300px;
+    height: 620px;
+    background: #f8f9fa; 
+    border: 1px solid #dee2e6; 
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pipewireall-card:hover {
+    transform: translateY(-8px); 
+}
+
+.pipewireall-carousel {
+    margin-bottom: 15px;
+}
+
+.pipewireall-card-content {
+    padding: 20px; 
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    overflow: hidden;
+}
+
+.pipewireall-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px; 
+}
+
+.pipewireall-header h3 {
+    font-size: 20px; 
+    color: #190ede; 
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pipewireall-card-content p {
+    margin: 5px 0;
+    font-weight: bold;
+    color: #495057; 
+    word-wrap: break-word;
+}
+
+.pipewireall-card-content p strong {
+    color: #000;
+}
+
+.pipewireall-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.pipewireall-view-details-button,
+.pipewireall-favourite-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.pipewireall-like-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+}
+
+.pipewireall-favourite-button {
+    font-size: 20px;
+    cursor: pointer;
+    width: auto; 
+    background: transparent; 
+    border: none; 
+    margin: 0 0 5px 0; 
+}
+
+.pipewireall-like-count {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+.pipewireall-view-details-button:hover,
+.pipewireall-favourite-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+}
+
+.pipewireall-favourite-icon {
+    font-size: 24px;
+}
+
+.pipewireall-favourite-icon.filled {
+    color: red;
+}
+
+.pipewireall-carousel img {
+    height: 200px; 
+    width: 100%; 
+    object-fit: cover; 
+}
+.pipewireall-search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto; 
+    margin-top: -40px;
+}
+
+.pipewireall-search-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px; 
+    font-size: 16px;
+    width: 100%; 
+    max-width: 500px;
+    transition: border-color 0.3s;
+}
+
+.pipewireall-search-container button {
+    padding: 12px 15px; 
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.pipewireall-search-container button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.pipewireall-search-container button:active {
+    transform: translateY(0); 
+}
+
+/* Media Queries */
+@media screen and (max-width: 600px) {
+    .pipewireall-card {
+        width: 80%;
+        height: auto; 
+    }
+
+    .pipewireall-header-container h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 900px) and (min-width: 600px) {
+    .pipewireall-card {
+        width: 40%;
+        height: auto; 
+    }
+    .pipewireall-card-content p {
+        font-size: 13px;
+    }
+    .pipewireall-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 900px) {
+    .pipewireall-card {
+        width: 23%;
+        height: auto; 
+    }
+    .pipewireall-card-content p {
+        font-size: 13px;
+    }
+    .pipewireall-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+    .pipewireall-card {
+        width: 23%;
+        height: auto; 
+    }
+    .pipewireall-card-content p {
+        font-size: 13px;
+    }
+    .pipewireall-header-container h2 {
+        font-size: 25px;
+    }
+}

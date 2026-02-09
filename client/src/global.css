@@ -1,0 +1,108 @@
+/* ============================================
+   GLOBAL RESET - DO NOT MODIFY
+   ============================================ */
+
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* ============================================
+     MATERIAL-UI TEXTFIELD FIX + HEIGHT ADJUSTMENT
+     ============================================ */
+  
+  /* Remove border from MUI input container + Set height */
+  .MuiOutlinedInput-root {
+    border: none !important;
+    padding: 0 !important;
+    height: 40px; /* ← ADJUST THIS VALUE (default is 56px) */
+  }
+  
+  /* Remove border from actual input element + Adjust padding */
+  .MuiOutlinedInput-root input,
+  .MuiOutlinedInput-input,
+  .MuiInputBase-input {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 8px 14px !important; /* ← Reduced padding for smaller height */
+  }
+  
+  /* Adjust label position for smaller height */
+  .MuiInputLabel-outlined {
+    transform: translate(14px, 10px) scale(1);
+  }
+  
+  .MuiInputLabel-outlined.MuiInputLabel-shrink {
+    transform: translate(14px, -9px) scale(0.75);
+  }
+  
+  /* Only fieldset should have border */
+  .MuiOutlinedInput-notchedOutline {
+    border: 1px solid rgba(0, 0, 0, 0.23) !important;
+  }
+  
+  /* Hover state */
+  .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.87) !important;
+  }
+  
+  /* Focused state */
+  .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border: 2px solid #1976d2 !important;
+  }
+  
+  /* ============================================
+     REGULAR INPUT STYLES
+     (For non-MUI inputs only)
+     ============================================ */
+  
+  /* Target only inputs that are NOT part of MUI */
+  input[type="text"]:not(.MuiInputBase-input):not(.MuiOutlinedInput-input),
+  input[type="number"]:not(.MuiInputBase-input):not(.MuiOutlinedInput-input),
+  input[type="tel"]:not(.MuiInputBase-input):not(.MuiOutlinedInput-input),
+  input[type="email"]:not(.MuiInputBase-input):not(.MuiOutlinedInput-input),
+  textarea:not(.MuiInputBase-input),
+  select:not(.MuiSelect-select) {
+    width: 100%;
+    padding: 1.1rem 1.3rem;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    background: #ffffff;
+    transition: all 0.3s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+  
+  input:not(.MuiInputBase-input):focus,
+  textarea:not(.MuiInputBase-input):focus,
+  select:not(.MuiSelect-select):focus {
+    border-color: #251A64;
+    outline: none;
+    box-shadow: 0 4px 20px rgba(37, 26, 100, 0.15);
+  }
+  
+  /* ============================================
+     THIRD PARTY RESETS
+     ============================================ */
+  
+  /* Reset Ant Design styles */
+  .ant-input,
+  .ant-input-affix-wrapper,
+  .ant-select-selector {
+    border: none !important;
+  }
+  
+  /* Reset Material Tailwind styles */
+  input[class*="border-"],
+  input[class*="border-blue"] {
+    border-width: 0 !important;
+  }
+  

@@ -1,0 +1,223 @@
+/* General container styles */
+.sand21-category-container {
+    padding: 20px;
+    margin-top: 70px;
+    margin-bottom: 40px;
+}
+
+/* Header Section */
+.sand21-header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.sand21-header-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-right: 10px;
+}
+
+/* Grid layout for card containers */
+.sand21-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* Single Card Style */
+.sand21-card {
+    width: 270px;
+    height: 600px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.sand21-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image Section (Carousel or Single Image) */
+.sand21-carousel {
+    margin-bottom: 15px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.sand21-carousel img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Card Content Section (Text) */
+.sand21-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.sand21-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.sand21-header h3 {
+    font-size: 20px;
+    color: #190ede;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.sand21-header p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.sand21-card-content p {
+    margin: 5px 0;
+    color: #495057;
+    word-wrap: break-word;
+}
+
+.sand21-card-content p strong {
+    color: #000;
+}
+
+/* Card Buttons Section */
+.sand21-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.sand21-view-details-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.sand21-view-details-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+}
+
+/* Loading Spinner */
+.sand21-loading-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* Favourite Button */
+.sand21-favourite-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 14px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.sand21-favourite-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+}
+
+/* Like Count Section */
+.sand21-like-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.sand21-like-count {
+    font-size: 14px;
+    color: #495057;
+}
+
+/* Media Queries */
+@media screen and (max-width: 500px) {
+    .sand21-card {
+        width: auto;
+        height: auto;
+        margin-left: -35px;
+    }
+
+    .sand21-header-container h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 800px) and (min-width: 500px) {
+    .sand21-card {
+        width: 80%;
+        height: auto;
+    }
+
+    .sand21-header-container h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1120px) and (min-width: 900px) {
+    .sand21-card {
+        width: 40%;
+        height: auto;
+    }
+    .sand21-card-content p {
+        font-size: 13px;
+    }
+    .sand21-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 1120px) {
+    .sand21-card {
+        width: 23%;
+        height: auto;
+    }
+    .sand21-card-content p {
+        font-size: 13px;
+    }
+    .sand21-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+    .sand21-card {
+        width: 23%;
+        height: auto;
+    }
+    .sand21-card-content p {
+        font-size: 13px;
+    }
+    .sand21-header-container h2 {
+        font-size: 25px;
+    }
+}

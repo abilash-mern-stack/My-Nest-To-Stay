@@ -1,0 +1,84 @@
+/* General mobile styles (adjust for phone screens) */
+@media (max-width: 768px) {
+  .hero-container {
+    padding: 10px;
+    margin-top: 20px;
+  }
+
+  .search-box {
+    width: 100%;
+    margin: 0;
+    border-radius: 15px;
+    padding: 15px;
+  }
+
+  .importancenav {
+    font-size: 14px; /* Smaller font size */
+    padding: 10px;
+    margin: 5px 0;
+    display: block; /* Stack buttons vertically */
+    text-align: center;
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    margin-bottom: 10px; /* Add spacing between fields */
+  }
+
+  .search-results-title {
+    font-size: 24px; /* Adjust title font size */
+  }
+
+  .marquee-container {
+    padding: 10px 0;
+    font-size: 16px; /* Adjust text size */
+  }
+
+  /* Adjust button hover effects */
+  .importancenav:hover {
+    background-color: #f2f2f2;
+    color: #000;
+  }
+
+  .importancenav.active {
+    background-color: #ff2768;
+    color: white;
+  }
+
+  .hero-container img {
+    width: 100%;
+    height: auto;
+  }
+
+  .search-results-box {
+    padding: 15px;
+  }
+}
+
+/* Smallest screen sizes (extra-small devices) */
+@media (max-width: 480px) {
+  .hero-container {
+    padding: 5px;
+  }
+
+  .importancenav {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .search-input {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .search-box {
+    border-radius: 10px;
+  }
+
+  .marquee-container {
+    font-size: 14px;
+  }
+}

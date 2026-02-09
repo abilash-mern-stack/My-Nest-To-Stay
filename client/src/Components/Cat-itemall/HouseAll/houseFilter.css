@@ -1,0 +1,183 @@
+.house-filter-navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.house-filter-form {
+  width: 100%;
+}
+
+.house-filter-grid {
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+/* ✅ NEW: Container for all filter inputs */
+.house-filter-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  flex: 1;
+}
+
+.house-filter-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 120px;
+}
+
+.house-filter-column label {
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+.house-filter-select,
+.house-filter-input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background-color: #f9f9f9;
+  font-size: 14px;
+  transition: border 0.3s ease;
+  width: 100%;
+  height: 40px;
+}
+
+.house-filter-budget {
+  display: flex;
+  gap: 8px;
+}
+
+.house-filter-input {
+  min-width: 0;
+}
+
+.house-filter-select:focus,
+.house-filter-input:focus {
+  border-color: #251A64;
+  outline: none;
+  background-color: #fff;
+}
+
+/* ✅ UPDATED: Compact button aligned right */
+.house-filter-action {
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0; /* ✅ Don't shrink */
+}
+
+.house-filter-apply-button {
+  background-color: #251A64;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px; /* ✅ Compact padding */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  white-space: nowrap;
+}
+
+.house-filter-apply-button:hover {
+  background-color: #1a1352;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(37, 26, 100, 0.2);
+}
+
+.house-filter-apply-button:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .house-filter-column {
+    min-width: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .house-filter-navbar {
+    padding: 12px 15px;
+  }
+  
+  .house-filter-grid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .house-filter-inputs {
+    width: 100%;
+  }
+  
+  .house-filter-column {
+    min-width: calc(50% - 7.5px);
+  }
+  
+  .house-filter-budget {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .house-filter-action {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .house-filter-apply-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .house-filter-navbar {
+    padding: 10px 12px;
+  }
+  
+  .house-filter-inputs {
+    gap: 10px;
+  }
+  
+  .house-filter-column {
+    min-width: 100%;
+  }
+  
+  .house-filter-select,
+  .house-filter-input {
+    padding: 9px 11px;
+    font-size: 14px;
+    height: 38px;
+  }
+  
+  .house-filter-column label {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  .house-filter-apply-button {
+    height: 38px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .house-filter-navbar {
+    padding: 8px 10px;
+  }
+  
+  .house-filter-select,
+  .house-filter-input,
+  .house-filter-apply-button {
+    font-size: 13px;
+    height: 36px;
+    padding: 8px 10px;
+  }
+}

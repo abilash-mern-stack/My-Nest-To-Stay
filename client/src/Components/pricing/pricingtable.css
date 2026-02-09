@@ -1,0 +1,272 @@
+.pricing-container {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    padding: 80px 20px;
+    background-color: #f7f7f7;
+}
+
+.active-plan-card,
+.inactive-plan-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 80%; 
+    max-width: 400px; 
+}
+
+.active-plan-card {
+    background-color: #d4edda; 
+    border-color: #c3e6cb;
+    border: 1px solid #c3e6cb;
+}
+
+.inactive-plan-card {
+    background-color: #f8d7da; 
+    border-color: #f5c6cb;
+    border: 1px solid #f5c6cb;
+}
+
+.active-plan-card h3,
+.inactive-plan-card h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.active-plan-card .price,
+.inactive-plan-card .price {
+    font-size: 30px;
+    font-weight: 700;
+    color: #2ecc71;
+    margin-bottom: 15px;
+}
+
+.plans-wrapper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    justify-items: center;  
+    margin-top: 50px;
+}
+
+.plan {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 500px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+    width: 100%; 
+    max-width: 350px;
+}
+
+.plan:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.plan-header {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 15px;
+    border-radius: 8px 8px 0 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.best-seller-tag,
+.recommended-tag {
+    position: absolute;
+    top: -18px;
+    right: -10px;
+    padding: 8px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.best-seller-tag {
+    background-color: #ffcc00;
+}
+
+.recommended-tag {
+    background-color: #1abc9c;
+}
+
+.plan-header h3 {
+    margin: 0;
+    color: #ffffff;
+}
+
+.plan .price {
+    font-size: 28px;
+    color: #2ecc71;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.plan-details {
+    margin: 30px 0;
+}
+
+.plan-details p {
+    text-align: left;
+    font-size: 16px;
+    color: #555555;
+    margin: 10px 0;
+}
+
+.plan-details p strong {
+    font-weight: 600;
+    color: #2e2e2e;
+}
+
+.cross {
+    color: red;
+    font-size: 18px;
+}
+
+.check {
+    color: green;
+    font-size: 18px;
+}
+
+.buy-now {
+    background-color: #1a1a2e;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: auto;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.buy-now:hover {
+    background-color: #162447;
+    transform: scale(1.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.buy-now.disabled {
+    background-color: #ccc;
+    color: #777;
+    cursor: not-allowed;
+}
+
+@media (max-width: 1024px) {
+    .pricing-container {
+        padding: 60px 20px;
+    }
+
+    .plans-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .plan {
+        min-height: 450px;
+        max-width: 100%; 
+    }
+
+    .plan-header {
+        font-size: 22px;
+    }
+
+    .buy-now {
+        padding: 12px 25px;
+        font-size: 16px;
+    }
+
+    .active-plan-card,
+    .inactive-plan-card {
+        padding: 20px 15px;
+        margin-bottom: 20px;
+        width: 90%; 
+        max-width: 450px;
+    }
+}
+
+@media (max-width: 768px) {
+    .pricing-container {
+        padding: 40px 10px;
+    }
+
+    .plans-wrapper {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .plan {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .modal-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .modal-content h2 {
+        font-size: 20px;
+    }
+
+    .modal-content p {
+        font-size: 16px;
+    }
+
+    .input-field {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .buy-now,
+    .confirm-button {
+        padding: 10px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pricing-container {
+        padding: 20px;
+    }
+
+    .plan-header {
+        font-size: 20px;
+    }
+
+    .plan .price {
+        font-size: 24px;
+    }
+
+    .buy-now {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}

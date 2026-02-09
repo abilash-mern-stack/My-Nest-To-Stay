@@ -1,0 +1,186 @@
+/* General container styles */
+.catering21-card-container {
+  padding: 20px;
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
+
+/* Header Section */
+.catering21-header {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.catering21-header h2 {
+  font-size: 24px;
+  color: #333;
+  margin-right: 10px;
+}
+
+/* Grid layout for card containers */
+.catering21-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+/* Single Card Style */
+.catering21-card {
+  width: 270px;
+  height: 500px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.catering21-card:hover {
+  transform: scale(1.02);
+}
+
+/* Image Section (Carousel or Single Image) */
+.catering21-carousel {
+  margin-bottom: 15px;
+  height: 200px; 
+  overflow: hidden;
+}
+
+.catering21-carousel img {
+  height: 200px; 
+  width: 100%; 
+  object-fit: cover; 
+}
+
+/* Card Content Section (Text) */
+.catering21-card-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+/* Card Header (Title and Price) */
+.catering21-card-content h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.catering21-card-content p {
+  margin: 5px 0;
+  color: #495057;
+  word-wrap: break-word;
+}
+
+.catering21-card-content p strong {
+  color: #000;
+}
+
+/* Card Buttons Section */
+.catering21-card-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.catering21-view-details-button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.catering21-view-details-button:hover {
+  background-color: #0056b3;
+}
+
+/* Loading Spinner */
+.catering21-loading-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 500px) {
+  .catering21-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .catering21-header h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 800px) and (min-width: 500px) {
+  .catering21-card {
+    width: 80%;
+    height: auto;
+  }
+
+  .catering21-header h2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1120px) and (min-width: 900px) {
+  .catering21-card {
+    width: 40%;
+    height: auto;
+  }
+
+  .catering21-card-content p {
+    font-size: 13px;
+  }
+
+  .catering21-header h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 1120px) {
+  .catering21-card {
+    width: 23%;
+    height: auto;
+  }
+
+  .catering21-card-content p {
+    font-size: 13px;
+  }
+
+  .catering21-header h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+  .catering21-card {
+    width: 23%;
+    height: auto;
+  }
+
+  .catering21-card-content p {
+    font-size: 13px;
+  }
+
+  .catering21-header h2 {
+    font-size: 25px;
+  }
+}

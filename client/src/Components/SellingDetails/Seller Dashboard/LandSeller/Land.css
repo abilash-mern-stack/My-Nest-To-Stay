@@ -1,0 +1,199 @@
+/* General container styles */
+.land21-category-container {
+  padding: 20px;
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
+
+/* Header Section */
+.land21-header-container {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.land21-header-container h2 {
+  font-size: 24px;
+  color: #333;
+  margin-right: 10px;
+}
+
+/* Grid layout for card containers */
+.land21-card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+}
+
+/* Single Card Style */
+.land21-card {
+  width: 270px;
+  height: 600px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.land21-card:hover {
+  transform: scale(1.02);
+}
+
+/* Image Section (Carousel or Single Image) */
+.land21-carousel {
+  margin-bottom: 15px;
+  height: 200px; 
+  overflow: hidden;
+}
+
+.land21-carousel img {
+  height: 200px; 
+  width: 100%; 
+  object-fit: cover; 
+}
+
+/* Card Content Section (Text) */
+.land21-card-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+/* Card Header (Title and Price) */
+.land21-card-content h3 {
+  font-size: 20px;
+  color: #333;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.land21-card-content p {
+  margin: 5px 0;
+  color: #495057;
+  word-wrap: break-word;
+}
+
+.land21-card-content p strong {
+  color: #000;
+}
+
+/* Card Buttons Section */
+.land21-card-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.land21-view-details-button {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.land21-view-details-button:hover {
+  background-color: #0056b3;
+}
+
+/* Like Section */
+.land21-like-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.land21-like-count {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Loading Spinner */
+.land21-loading-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 500px) {
+  .land21-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .land21-header-container h2 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 800px) and (min-width: 500px) {
+  .land21-card {
+    width: 80%;
+    height: auto;
+  }
+
+  .land21-header-container h2 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 1120px) and (min-width: 900px) {
+  .land21-card {
+    width: 40%;
+    height: auto;
+  }
+
+  .land21-card-content p {
+    font-size: 13px;
+  }
+
+  .land21-header-container h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 1200px) and (min-width: 1120px) {
+  .land21-card {
+    width: 23%;
+    height: auto;
+  }
+
+  .land21-card-content p {
+    font-size: 13px;
+  }
+
+  .land21-header-container h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+  .land21-card {
+    width: 23%;
+    height: auto;
+  }
+
+  .land21-card-content p {
+    font-size: 13px;
+  }
+
+  .land21-header-container h2 {
+    font-size: 25px;
+  }
+}

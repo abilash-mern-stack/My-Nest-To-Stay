@@ -1,0 +1,90 @@
+/* Main Container */
+.houseview2-product-view-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin: 100px auto 50px;
+  max-width: 1200px;
+}
+
+/* Card Styles */
+.houseview2-product-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+}
+
+/* Image Section */
+.houseview2-product-images-section {
+  flex: 1;
+  position: relative;
+}
+
+.houseview2-banner-image {
+  width: 100%;
+  height: 300px; /* Adjust for banner height */
+  object-fit: cover;
+  border-bottom: 2px solid #eee;
+}
+
+/* Details Section */
+.houseview2-product-details-section {
+  flex: 2; /* Adjusted to take more space */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.houseview2-product-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Action Buttons */
+.houseview2-action-buttons {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  gap: 15px;
+  margin-top: auto; /* Push buttons to bottom */
+  align-items: center; /* Center buttons */
+}
+
+/* Button Styles */
+.houseview2-action-buttons Button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.houseview2-action-buttons .MuiButton-containedPrimary {
+  background-color: #007bff;
+  color: white;
+}
+
+.houseview2-action-buttons .MuiButton-containedSecondary {
+  background-color: #dc3545;
+  color: white;
+}
+
+.houseview2-action-buttons Button:hover {
+  background-color: rgba(0, 123, 255, 0.9);
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .houseview2-product-card {
+    flex-direction: column;
+  }
+
+  .houseview2-banner-image {
+    height: 200px; /* Adjust height for smaller screens */
+  }
+}

@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7f7; 
+    margin: 0;
+    padding: 0;
+}
+
+.loanall-container {
+    padding: 20px; 
+    margin-bottom: 50px;
+    margin-top: 100px;
+}
+
+.loanall-header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px; 
+}
+
+.loanall-header-container h2 {
+    font-size: 36px; 
+    color: #333;
+    font-weight: 600; 
+}
+
+.loanall-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; 
+    justify-content: center;
+}
+
+.loanall-card {
+    width: 90%;
+    max-width: 320px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s; 
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.loanall-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); 
+}
+
+.loanall-card-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.loanall-card-content h3 {
+    margin: 0 0 10px; 
+    font-size: 22px; 
+    color: #007bff; 
+    font-weight: 600; 
+}
+
+.loanall-card-content p {
+    margin: 5px 0; 
+    color: #555;
+}
+
+.loanall-search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    width: 100%;
+    max-width: 600px; 
+    margin: 20px auto; 
+}
+
+.loanall-search-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-right: 5px; 
+    font-size: 16px;
+    width: 100%; 
+    max-width: 600px;
+    transition: border-color 0.3s;
+}
+
+.loanall-search-input:focus {
+    border-color: #007bff; 
+    outline: none;
+}
+
+.loanall-search-button {
+    padding: 12px 15px; 
+    width: 100px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.loanall-search-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+.loanall-search-button:active {
+    transform: translateY(0); 
+}
+
+.no-loans-message {
+    text-align: center;
+    color: #999;
+    font-size: 18px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .loanall-card-container {
+        gap: 10px; 
+    }
+    
+    .loanall-card {
+        max-width: 90%; 
+    }
+}

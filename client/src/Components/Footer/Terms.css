@@ -1,0 +1,137 @@
+/* Base Styles */
+.res-termbox {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.res-termbox h1, .res-termbox h4 {
+    font-size: 22px;
+    color: green;
+}
+b {
+    color: #ed155d; /* Green for emphasis */
+}
+
+.res-box1, .res-box2 {
+    padding: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.res-privacy-link {
+    font-size: 14px;
+    color: blue;
+    text-decoration: none;
+}
+
+.res-privacy-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Views */
+
+/* Mobile View (up to 600px) */
+@media only screen and (max-width: 600px) {
+    .res-termbox {
+        padding: 10px;
+        overflow: hidden;
+        
+    }
+
+    .res-termbox h1, .res-termbox h4 {
+        font-size: 18px;
+    }
+
+    .res-box1, .res-box2 {
+        padding: 10px;
+        overflow: hidden;
+        
+    }
+
+    .res-privacy-link {
+        font-size: 12px;
+    }
+}
+
+/* Tablet View (601px to 800px) */
+@media only screen and (min-width: 601px) and (max-width: 800px) {
+    .res-termbox {
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    .res-termbox h1, .res-termbox h4 {
+        font-size: 20px;
+    }
+
+    .res-box1, .res-box2 {
+        padding: 12px;
+    }
+
+    .res-privacy-link {
+        font-size: 13px;
+    }
+}
+
+/* Laptop View (801px to 1000px) */
+@media only screen and (min-width: 801px) and (max-width: 1000px) {
+    .res-termbox {
+        padding: 18px;
+        overflow: hidden;
+    }
+
+    .res-termbox h1, .res-termbox h4 {
+        font-size: 21px;
+    }
+
+    .res-box1, .res-box2 {
+        padding: 14px;
+        overflow: hidden;
+    }
+
+    .res-privacy-link {
+        font-size: 14px;
+    }
+}
+
+/* Larger Laptop View (1001px to 1200px) */
+@media only screen and (min-width: 1001px) and (max-width: 1200px) {
+    .res-termbox {
+        padding: 20px;
+        overflow: hidden;
+    }
+
+    .res-termbox h1, .res-termbox h4 {
+        font-size: 22px;
+    }
+
+    .res-box1, .res-box2 {
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    .res-privacy-link {
+        font-size: 14px;
+    }
+}
+
+/* Extra Large View (above 1200px) */
+@media only screen and (min-width: 1201px) {
+    .res-termbox {
+        padding: 25px;
+        overflow: hidden;
+    }
+
+    .res-termbox h1, .res-termbox h4 {
+        font-size: 24px;
+    }
+
+    .res-box1, .res-box2 {
+        padding: 18px;
+        overflow: hidden;
+    }
+
+    .res-privacy-link {
+        font-size: 15px;
+    }
+}

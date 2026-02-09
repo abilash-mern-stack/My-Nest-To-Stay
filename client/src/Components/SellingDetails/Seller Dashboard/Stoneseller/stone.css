@@ -1,0 +1,217 @@
+/* General container styles */
+.stone21-category-container {
+    padding: 20px;
+    margin-top: 70px;
+    margin-bottom: 40px; /* Adjusted margin to align with wood21 */
+}
+
+/* Header Section */
+.stone21-header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.stone21-header-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-right: 10px;
+}
+
+/* Grid layout for card containers */
+.stone21-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+/* Single Card Style */
+.stone21-card {
+    width: 270px;
+    height: 600px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.stone21-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image Section (Carousel or Single Image) */
+.stone21-carousel {
+    margin-bottom: 15px;
+    height: 200px;
+    overflow: hidden;
+}
+
+.stone21-carousel img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Card Content Section (Text) */
+.stone21-card-content {
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.stone21-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.stone21-header h3 {
+    font-size: 20px;
+    color: #190ede;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.stone21-header p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.stone21-card-content p {
+    margin: 5px 0;
+    color: #495057;
+    word-wrap: break-word;
+}
+
+.stone21-card-content p strong {
+    color: #000;
+}
+
+/* Card Buttons Section */
+.stone21-card-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.stone21-view-details-button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+    color: #007bff;
+    transition: color 0.3s, background-color 0.3s;
+}
+
+.stone21-view-details-button:hover {
+    background-color: transparent;
+    color: #0056b3;
+}
+
+/* Like Section */
+.stone21-like-container {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #007bff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stone21-like-count {
+    font-size: 14px;
+    color: #6c757d;
+}
+
+/* Loading Spinner */
+.stone21-loading-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* Media Queries */
+@media screen and (max-width: 500px) {
+    .stone21-card {
+        width: auto;
+        height: auto;
+        margin-left: -35px;
+    }
+
+    .stone21-header-container h2 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 800px) and (min-width: 500px) {
+    .stone21-card {
+        width: 80%;
+        height: auto;
+    }
+
+    .stone21-header-container h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1120px) and (min-width: 900px) {
+    .stone21-card {
+        width: 40%;
+        height: auto;
+    }
+
+    .stone21-card-content p {
+        font-size: 13px;
+    }
+
+    .stone21-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1200px) and (min-width: 1120px) {
+    .stone21-card {
+        width: 23%;
+        height: auto;
+    }
+
+    .stone21-card-content p {
+        font-size: 13px;
+    }
+
+    .stone21-header-container h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 1300px) and (min-width: 1200px) {
+    .stone21-card {
+        width: 23%;
+        height: auto;
+    }
+
+    .stone21-card-content p {
+        font-size: 13px;
+    }
+
+    .stone21-header-container h2 {
+        font-size: 25px;
+    }
+}

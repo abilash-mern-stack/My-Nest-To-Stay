@@ -1,0 +1,296 @@
+/* Compact Popup Styles */
+.dialog-container {
+  display: flex;
+  flex-direction: row;
+  height: 280px; /* Reduced height */
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.dialog-image-section {
+  flex: 1;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px; /* Reduced padding */
+}
+
+.dialog-image {
+  width: 70%; /* Smaller image */
+  height: auto;
+  border-radius: 8px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.dialog-form-section {
+  flex: 1;
+  padding: 15px; /* Reduced padding */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  height: 280px; /* Match container height */
+  background: white;
+}
+
+.dialog-header {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+/* Compact Input Fields */
+.input-field.compact-input {
+  width: 100%;
+  padding: 8px 12px; /* Reduced padding */
+  margin: 6px 0; /* Reduced margin */
+  border: 1.5px solid #e0e0e0;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 14px; /* Smaller font */
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+  background: white;
+  height: 36px; /* Fixed height */
+}
+
+.input-field.compact-input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+}
+
+.input-field.compact-input::placeholder {
+  color: #999;
+  font-size: 13px; /* Smaller placeholder */
+}
+
+/* Compact Dialog Content */
+.compact-dialog-content {
+  padding: 0 !important; /* Remove default padding */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: white !important;
+}
+
+/* Compact Popup Title */
+.popup-title {
+  text-align: center;
+  font-weight: 700 !important;
+  margin-bottom: 4px !important; /* Reduced margin */
+  background: linear-gradient(45deg, #2c3e50, #3498db);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.1rem !important; /* Smaller font */
+}
+
+.popup-text {
+  text-align: center;
+  margin-bottom: 12px !important; /* Reduced margin */
+  color: #666;
+  font-size: 0.8rem !important; /* Smaller font */
+}
+
+/* Compact Actions */
+.dialog-actions.compact-actions {
+  margin-top: 12px !important; /* Reduced margin */
+  display: flex;
+  justify-content: center;
+  padding: 0 !important;
+}
+
+.register-button.compact-button {
+  background: linear-gradient(45deg, #2c3e50, #3498db) !important;
+  color: white !important;
+  font-weight: 600 !important;
+  padding: 6px 20px !important; /* Reduced padding */
+  border-radius: 6px !important;
+  font-size: 14px !important; /* Smaller font */
+  min-width: 100px !important; /* Fixed width */
+  height: 32px !important; /* Fixed height */
+}
+
+.register-button.compact-button:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 2px 8px rgba(52, 152, 219, 0.3) !important;
+}
+
+/* Compact Success Message */
+.success-message.compact-success {
+  text-align: center;
+  margin-top: 10px !important; /* Reduced margin */
+  padding: 15px !important; /* Reduced padding */
+  background: white !important;
+}
+
+/* Or text separator - Compact */
+.or-text {
+  text-align: center;
+  margin: 8px 0 !important; /* Reduced margin */
+  font-size: 12px !important; /* Smaller font */
+  color: #888 !important;
+  position: relative;
+}
+
+.or-text::before,
+.or-text::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 25%; /* Shorter lines */
+  height: 1px;
+  background: #e0e0e0;
+}
+
+.or-text::before {
+  left: 0;
+}
+
+.or-text::after {
+  right: 0;
+}
+
+/* Login link - Compact */
+.login-link {
+  text-align: center;
+  cursor: pointer;
+  font-size: 12px !important; /* Smaller font */
+  color: #3498db !important;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-top: 6px !important; /* Reduced margin */
+}
+
+.login-link:hover {
+  color: #2980b9 !important;
+  text-decoration: underline;
+}
+
+/* Close icon - Smaller */
+.close-icon {
+  color: #666;
+  transition: all 0.3s ease;
+  padding: 4px !important; /* Reduced padding */
+}
+
+.close-icon:hover {
+  color: #333;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.close-icon .MuiSvgIcon-root {
+  font-size: 18px !important; /* Smaller icon */
+}
+
+/* Unclosable popup styles */
+.dialog-container.unclosable {
+  position: relative;
+}
+
+.dialog-container.unclosable::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.02);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Compact Popup Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.popup-content.compact-popup {
+  animation: slideIn 0.3s ease-out;
+  backdrop-filter: none !important;
+  background: white !important;
+  max-width: 400px !important; /* Limit maximum width */
+  margin: auto;
+}
+
+/* Ensure MUI dialog paper has no blur */
+.MuiDialog-paper {
+  backdrop-filter: none !important;
+  background: white !important;
+  border-radius: 12px !important;
+}
+
+/* Mobile responsiveness for compact popup */
+@media (max-width: 600px) {
+  .dialog-container {
+    flex-direction: column;
+    height: 320px; /* Slightly taller for mobile */
+    width: 300px;
+    margin: 0 auto;
+  }
+  
+  .dialog-image-section {
+    flex: none;
+    height: 100px; /* Smaller image section */
+    padding: 10px;
+  }
+  
+  .dialog-image {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .dialog-form-section {
+    flex: none;
+    height: 220px;
+    padding: 12px;
+  }
+  
+  .input-field.compact-input {
+    padding: 10px 12px;
+    font-size: 16px; /* Prevent zoom on iOS */
+    height: 40px;
+  }
+
+  .popup-content.compact-popup {
+    max-width: 320px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .dialog-container {
+    width: 280px;
+    height: 300px;
+  }
+  
+  .popup-content.compact-popup {
+    max-width: 300px !important;
+  }
+  
+  .dialog-form-section {
+    padding: 10px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 320px) {
+  .dialog-container {
+    width: 260px;
+    height: 280px;
+  }
+  
+  .popup-content.compact-popup {
+    max-width: 280px !important;
+  }
+}

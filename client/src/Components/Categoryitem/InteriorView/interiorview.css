@@ -1,0 +1,184 @@
+.interiorview-container {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 100px;
+    margin-bottom: 50px; /* Adjusted margin-bottom */
+}
+
+.interiorview-card {
+    background: #ffffff;
+    border: 2px solid #e0e0e0; /* Added border */
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    gap: 20px;
+}
+
+.interiorview-images-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.interiorview-main-image {
+    width: 100%;
+    height: 350px; /* Updated height */
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    border: 3px solid #ff6f61; /* Added border */
+}
+
+.interiorview-main-image:hover {
+    transform: scale(1.05);
+}
+
+.interiorview-thumbnail-carousel {
+    display: flex;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.interiorview-thumbnail {
+    width: 90px; /* Fixed thumbnail size */
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, border 0.3s;
+}
+
+.interiorview-thumbnail:hover {
+    transform: scale(1.05);
+    border: 2px solid #ff6f61; /* Added border on hover */
+}
+
+.interiorview-details-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.interiorview-title {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 10px; /* Adjusted margin */
+    text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.1);
+}
+
+.interiorview-details-section p {
+    margin: 8px 0; /* Adjusted margin */
+    line-height: 1.6;
+    color: #555; /* Added color */
+}
+
+.interiorview-contact-details-button {
+    margin: 20px 0;
+    padding: 12px; /* Adjusted padding */
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px; /* Added font size */
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.interiorview-contact-details-button:hover {
+    background-color: #0056b3;
+    transform: scale(1.02);
+}
+
+.interiorview-contact-details {
+    margin-top: 20px;
+    padding: 15px; /* Adjusted padding */
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.interiorview-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.interiorview-modal-content {
+    position: relative;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.interiorview-modal-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.interiorview-close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ff6f61; 
+    color: white;
+    border: none;
+    padding: 10px; 
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background-color 0.3s; 
+}
+
+.interiorview-close-button:hover {
+    background-color: darkred;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    .interiorview-card {
+        flex-direction: column;
+        padding: 15px; /* Adjusted padding */
+    }
+
+    .interiorview-thumbnail {
+        width: 70px; /* Adjusted thumbnail size */
+        height: 70px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .interiorview-thumbnail {
+        width: 60px; /* Adjusted thumbnail size */
+        height: 60px; 
+    }
+
+    .interiorview-title {
+        font-size: 24px; /* Adjusted font size */
+    }
+
+    .interiorview-contact-details-button {
+        padding: 10px; /* Adjusted padding */
+        font-size: 14px; /* Adjusted font size */
+    }
+}
